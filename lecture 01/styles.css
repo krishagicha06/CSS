@@ -1,0 +1,13 @@
+/* element selector   type selector */
+h1{
+    color: brown;
+}
+/* id selector */
+#heading-B {
+    color: blue;
+    font-size: 24px;
+    text-align: center;
+}
+.head{
+    color:rgb(24, 224, 121);
+}
