@@ -1,0 +1,23 @@
+/* .parent1{
+    color: red;
+} */
+/* all p in parent 1 family*/
+/* .parent1 .para{
+    color: red;
+} */
+/* all the .para class elements in  the parent 1 family */
+/* DECENDANT SELECTOR */
+
+.parent1 > .para{
+    color: red;
+}
+
+/* parent 1 ke direct .para */
+.parent1 + div{
+    background-color: aqua;
+}
+/* adjacent sibling selector */
+/* immediate badme aane wala */
+.parent1 ~ div{
+    background-color: aqua;
+}

@@ -1,0 +1,18 @@
+.outerbox{
+    border: 2px solid;
+    width: 800px;
+}
+.innerbox1{
+    display: inline-block;
+    width: 400px;
+    background-color: brown;
+    border: 3px solid;
+    box-sizing: border-box;
+}
+.innerbox2{
+    display: inline-block;
+    width: 400px;
+    background-color: blue;
+    border: 3px solid;
+    box-sizing: border-box;
+}

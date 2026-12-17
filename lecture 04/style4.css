@@ -1,0 +1,14 @@
+.box{
+    height: auto;
+    width: 1500px;
+    border: 2px solid;
+}
+.header{
+    border: 2px solid;
+    position: fixed;
+    /* sticky main div tak he scroll hora hai butt fixed main pura scroll hoga */
+    width: 1400px;
+    top: 10px;
+    color: blueviolet;
+    background-color: chartreuse;
+}

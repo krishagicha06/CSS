@@ -1,0 +1,8 @@
+body{
+    background-image: url(IMG_20260104_000635.jpg);
+    background-repeat: no-repeat;
+    height: 100vh;
+    background-size: contain;
+    background-position: center center;
+    background-color: aqua;
+}

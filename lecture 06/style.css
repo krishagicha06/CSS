@@ -1,0 +1,41 @@
+.box{
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    border: 2px solid black;
+    color: white;
+    flex-direction: row;
+}
+.outerbox{
+    display: flex;
+    background-color: pink;
+}
+#box2{
+    order: 1;
+}
+#box3{
+    flex-grow: 1;
+}
+#box4{
+    flex-grow: 2;
+}
+.outerbox1{
+    width: 200px;
+    display: flex;
+}
+#box6{
+    flex-shrink: 0;
+}
+#box5{
+    flex-shrink: 2;
+}
+.outerbox2{
+    display: flex;
+    background-color: pink;
+    height: 400px;
+    width: 250px;
+    align-items: center;
+}
+#box9{
+    align-self: end;
+}

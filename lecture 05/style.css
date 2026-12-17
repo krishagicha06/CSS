@@ -1,0 +1,44 @@
+.bigger{
+    width: 300px;
+    height: 300px;
+    border: 2px solid;
+    background-color: blanchedalmond;
+    display: flex;
+    flex-direction: row-reverse;
+    /* flex-wrap: wrap; */
+    /* flex-wrap: nowrap kn krega */
+    flex-wrap: wrap-reverse;
+    /* flex-direction: row,column,row-reverse */
+    /* justify-content: center; */
+    /* align-items: center; */
+    /* justify-content: space-around; */
+    /* justify-content: space-between;
+    justify-content: space-evenly; */
+}
+.smaller{
+    width: 100px;
+    height: 100px;
+    border: 2px solid;
+}
+#one{
+    background-color: red;
+}
+#two{
+    background-color: yellow;
+}
+#three{
+    background-color: blue;
+}
+#four{
+    background-color: brown;
+}
+.krish{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+/* body{
+    height: 100vh;
+    /* vh- view port height ...height jitna screen visible hai 
+    vw - view port width ...width jitna visible hai */

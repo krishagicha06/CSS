@@ -1,0 +1,90 @@
+.box{
+    height: 150px;
+    width: 150px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.first{
+    display: flex;
+    width: 500px;
+    height: 200px;
+    
+    justify-content: space-between;
+}
+.second{
+    display: flex;
+    width: 500px;
+    
+    height: 200px;
+    justify-content: space-between;
+    align-items: end;
+}
+.border{
+    border: 2px solid black;
+    width: 500px;
+}
+#one{
+    background-color: red;
+}
+#two{
+    background-color: yellow;
+}
+#three{
+    background-color: blue;
+}
+#four{
+    background-color: green;
+}
+.inner{
+    height: 100px;
+    width: 100px;
+    background-color: white;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+.inner2{
+    height: 75px;
+    width: 75px;
+    
+}
+.upper{
+    
+    display: flex;
+    justify-content: space-between;
+    
+    height: 37.5px;
+}
+.lower{
+    
+    display: flex;
+    justify-content: space-between;
+    
+    align-items: end;
+    height: 37.5px;
+}
+.smallboxes1{
+    height: 25px;
+    width: 25px;
+    border: 2px solid;
+    background-color: red;
+}
+.smallboxes2{
+    height: 25px;
+    width: 25px;
+    border: 2px solid;
+    background-color: yellow;
+}.smallboxes3{
+    height: 25px;
+    width: 25px;
+    border: 2px solid;
+    background-color: blue;
+}.smallboxes4{
+    height: 25px;
+    width: 25px;
+    border: 2px solid;
+    background-color: green;
+}

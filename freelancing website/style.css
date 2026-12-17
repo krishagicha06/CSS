@@ -1,0 +1,158 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    font-family: "poppins",sans-serif;
+}
+i{
+    color: green;
+    
+}
+.green{
+    color: green;
+}
+nav{
+    height: 70px;
+    background-color: rgba(0,0,0,0.8);
+    /* rgba where a stands for alpha which is opacity means how light and dark the color should be its always between 0 and 1 */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.white{
+    color: white;
+    
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    
+}
+
+li{
+    list-style: none;
+}
+li{
+    justify-content: space-evenly;
+    margin: 20px;
+}
+.nav a:hover{
+    border-bottom: 2px solid white;
+}
+.hero{
+    background-image: url(hero.webp);
+    height: 100vh;
+    background-position: center center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    
+}
+button{
+    background-color: green;
+    color: white;
+    text-decoration: none;
+    padding: 8px;
+    border-radius: 5px;
+    z-index: 2;
+    position: relative;
+}
+.hero a{
+    z-index: 2;
+}
+#center{
+    width: 500px; 
+    z-index: 2; 
+    text-align: center; 
+}
+.hero h1 {
+    font-size: 55px;
+    z-index: 2;
+    position: relative;
+}
+.hero em {
+    font-size: 25px;
+    z-index: 2;
+}
+
+.hero::before{
+    content: '';
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0,0,0,0.8);
+    position: absolute;
+}
+.getAjob{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+}
+.postAjob{
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 20px;
+    line-height: 20px;
+
+}
+.postAjob>*{
+    margin-bottom: 10px;
+}
+.postAjob>p{
+    line-height: 1.6;
+}
+.desktop{
+    background-color: green;
+    color: white;
+    border-radius: 100%;
+    height: 50px;
+    width: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.jobs{
+    display: flex;
+    justify-content: space-evenly;
+}
+.johnbox{
+    height: 500px;
+    width: 60%;
+    background-color: rgb(244, 244, 244);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 40px;
+}
+.johnbox>*{
+    margin-left: 100px;
+}
+.johnbox>p{
+    width: 600px;
+}
+.image{
+    width: 40%;
+    height: 500px;
+    
+}
+.image>img{
+    position: relative;
+    height: 80%;
+    width: 100%;
+    top: 10%;
+    right: 15%;
+
+}
+.row{
+    display: flex;
+}

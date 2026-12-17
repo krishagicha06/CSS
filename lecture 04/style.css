@@ -1,0 +1,43 @@
+.box{
+    height: 100px;
+    width: 100px;
+    border: 2px solid;
+    margin: 10px;
+}
+#box1{
+    background-color: red;
+    position: static;
+}
+#box2{
+    background-color: green;
+    position: relative;
+    top: 20px;
+    left: 50px;
+    bottom: 20px;
+    right: 50px;      
+    /* top aur left ko he priority milti haiiii smja bhadwe */
+}
+#box3{
+    background-color: yellow;
+    position: absolute;
+    /* absolute is positioned acc to body */
+    top: 15px;
+    left: 150px;
+}
+#box4{
+    background-color: blue;
+    height: 300px;
+    width: 300px;
+    position: relative;     
+    /* relative nhi diya tha  tohh box 3 will be positioned acc to bodyyyy */
+}
+#box5{
+    background-color: brown;
+    position: fixed;
+    top: 0px;
+}
+#box6{
+    background-color: chocolate;
+    position: sticky;
+    top: 10px;
+}

@@ -1,0 +1,29 @@
+.d-flex{
+    display: flex;
+}
+
+.d-col{
+    flex-direction: column;
+}
+
+.justify-content-end{
+    justify-content: end;
+}
+.justify-content-center{
+    justify-content: center;
+}
+
+.align-items-center{
+    align-items: center;
+}
+
+.text-muted{
+    /* hashcode is in hexadecimal format #rrggbb */
+    color:#777;
+}
+.text-success{
+    color: green;
+}
+.margin-top{
+    margin-top:20px ;
+}

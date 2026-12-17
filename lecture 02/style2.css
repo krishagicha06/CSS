@@ -1,0 +1,24 @@
+img{
+    border: 2px solid;
+    border-color: brown;
+}
+#cart{
+    border: 1px solid;
+    width: 100px;
+    padding: auto;
+    background-color: rgba(255, 255, 13, 0.96);
+    border-radius: 20%;
+}
+#free{
+    border: 0px solid;
+    background-color: rgb(10, 240, 102);
+}
+#alert{
+
+    color: red;
+}
+body{
+    width: 25 0px;
+    padding: 10px;
+    border: 2px solid;
+}

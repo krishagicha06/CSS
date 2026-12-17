@@ -1,0 +1,19 @@
+/* *{
+    color:red;
+    border: 10px solid green;
+} */
+/*  */
+*{
+    margin: 0;
+    padding: 0;
+}
+p{
+    width: 100px;
+    height: 100px;
+    margin: auto;
+    padding: 20px 20px;
+    background-color: pink;
+    border: 2px solid;
+    border-radius: 50%;
+    /* width: 10px; */
+}
